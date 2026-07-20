@@ -1,0 +1,203 @@
+@import "tailwindcss";
+
+/* ============================================================
+   PC Digital Solutions — Brand Design System
+   Deep-space navy · Guardian cyan · Championship gold
+   ============================================================ */
+
+:root {
+  --background: #070b16;
+  --surface: #0d1424;
+  --surface-2: #111a2e;
+  --border: #1e2a44;
+  --foreground: #e7eefb;
+  --muted: #93a2be;
+
+  --cyan: #38e1ff;
+  --cyan-deep: #1197c9;
+  --blue: #4f8bff;
+  --baby-blue: #8ecbff;
+  --silver: #c7d2e3;
+  --gold: #f6bd4a;
+  --gold-deep: #d69324;
+  --danger: #ff5b6e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-cyan: var(--cyan);
+  --color-cyan-deep: var(--cyan-deep);
+  --color-blue: var(--blue);
+  --color-baby-blue: var(--baby-blue);
+  --color-silver: var(--silver);
+  --color-gold: var(--gold);
+  --color-gold-deep: var(--gold-deep);
+  --color-danger: var(--danger);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Ambient background: layered aurora glow — cyan, blue, baby blue, silver */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -12%;
+  z-index: -2;
+  background:
+    radial-gradient(1000px 720px at 82% -10%, rgba(56, 225, 255, 0.24), transparent 60%),
+    radial-gradient(880px 640px at 3% 4%, rgba(79, 139, 255, 0.22), transparent 62%),
+    radial-gradient(820px 820px at 50% 118%, rgba(142, 203, 255, 0.18), transparent 62%),
+    radial-gradient(600px 600px at 96% 68%, rgba(199, 210, 227, 0.12), transparent 60%),
+    radial-gradient(560px 560px at 8% 82%, rgba(142, 203, 255, 0.12), transparent 60%),
+    radial-gradient(720px 720px at 22% 108%, rgba(246, 189, 74, 0.06), transparent 60%);
+  animation: aurora-drift 26s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Second, slower aurora sheen for depth + movement */
+body::after {
+  content: "";
+  position: fixed;
+  inset: -18%;
+  z-index: -3;
+  background:
+    radial-gradient(760px 760px at 28% 22%, rgba(79, 139, 255, 0.16), transparent 60%),
+    radial-gradient(700px 700px at 74% 58%, rgba(56, 225, 255, 0.13), transparent 60%),
+    radial-gradient(640px 640px at 60% 96%, rgba(199, 210, 227, 0.08), transparent 62%);
+  animation: aurora-drift-2 38s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Faint tech grid, above the aurora, below content */
+.bg-grid {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(142, 203, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(142, 203, 255, 0.055) 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: radial-gradient(ellipse 110% 90% at 50% 0%, #000 42%, transparent 100%);
+}
+
+/* Selection */
+::selection {
+  background: rgba(56, 225, 255, 0.28);
+  color: #fff;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--background); }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(var(--cyan-deep), var(--blue));
+  border-radius: 20px;
+  border: 2px solid var(--background);
+}
+
+/* ------------------------------------------------------------
+   Utility layer
+   ------------------------------------------------------------ */
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(100deg, #eaf3ff 0%, var(--cyan) 55%, var(--blue) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(100deg, var(--gold) 0%, #ffe6a8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .glass {
+    background: linear-gradient(180deg, rgba(17, 26, 46, 0.72), rgba(11, 17, 32, 0.72));
+    backdrop-filter: blur(14px);
+    border: 1px solid var(--border);
+  }
+
+  .ring-glow {
+    box-shadow: 0 0 0 1px rgba(56, 225, 255, 0.18), 0 24px 60px -28px rgba(56, 225, 255, 0.5);
+  }
+
+  .eyebrow {
+    font-family: var(--font-mono), monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.28em;
+    font-size: 0.72rem;
+  }
+}
+
+/* Guardian scan sweep on hero mark */
+@keyframes scan {
+  0% { transform: translateY(-120%); opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { transform: translateY(120%); opacity: 0; }
+}
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+@keyframes pulse-ring {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.04); }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes aurora-drift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(-2.5%, 2%, 0) scale(1.07); }
+}
+@keyframes aurora-drift-2 {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1.05); }
+  50% { transform: translate3d(3%, -2.5%, 0) scale(1); }
+}
+
+.animate-scan { animation: scan 3.6s ease-in-out infinite; }
+.animate-spin-slow { animation: spin-slow 26s linear infinite; }
+.animate-spin-slower { animation: spin-slow 44s linear infinite reverse; }
+.animate-pulse-ring { animation: pulse-ring 3.4s ease-in-out infinite; }
+.animate-float { animation: float 6s ease-in-out infinite; }
+.animate-marquee { animation: marquee 32s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-scan, .animate-spin-slow, .animate-spin-slower,
+  .animate-pulse-ring, .animate-float, .animate-marquee,
+  body::before, body::after {
+    animation: none !important;
+  }
+  html { scroll-behavior: auto; }
+}
