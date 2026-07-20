@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PC Digital Solutions — Portfolio
 
-## Getting Started
+The personal portfolio of **Aldo Chernes-Pineda** — Cybersecurity & IAM AI Engineer, founder of PC Digital Solutions, and creator of the **CyberShield AI** platform.
 
-First, run the development server:
+A dark, cinematic single-page site that opens on an interactive brand-board entrance, then walks through the CyberShield universe, engineering case studies, and community work.
+
+- **Live:** [pcdigitalsolutions.me](https://pcdigitalsolutions.me) *(deploy in progress)*
+- **Flagship project:** [CyberShield AI — El Guardián](https://cybershield.pcdigitalsolutions.tech)
+
+---
+
+## Highlights
+
+- **Interactive brand entrance** — a full-screen cover where each brand emblem (CyberShield AI, PC Digital Solutions, Latinxs for Cybersecurity, the Identity Suite) is a clickable portal into the site. Shows once per session, dissolves into the page on entry.
+- **The CyberShield universe** — a showcase of the flagship multi-agent defense platform: El Guardián (the routing brain) and its squad of four specialist agents.
+- **Engineering case studies** — long-form write-ups at `/work/[slug]`: multi-agent cyber defense, resilient enterprise networking, a HIPAA-aligned healthcare data platform, and a NIST 800-53 security-awareness program.
+- **Data-driven content** — all copy and links live in one file (`src/lib/content.ts`); sections read from it.
+- **Motion & theme** — Framer Motion reveals over a deep-space navy / guardian-cyan / championship-gold design system, with reduced-motion support.
+- **Production-ready** — SEO metadata, Open Graph / Twitter images, `sitemap.ts`, and `robots.ts` built in.
+
+## Tech stack
+
+| Layer | Choice |
+|---|---|
+| Framework | Next.js 16 (App Router, Turbopack) |
+| UI | React 19 · TypeScript |
+| Styling | Tailwind CSS 4 |
+| Animation | Framer Motion |
+| Fonts | Geist / Geist Mono (`next/font`) |
+| Hosting | Vercel |
+
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Other scripts:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build   # production build
+npm run start   # serve the production build
+npm run lint    # eslint
+```
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+  app/
+    layout.tsx          # root layout + SEO metadata
+    page.tsx            # home page — composes the entrance + sections
+    work/[slug]/        # individual case-study pages
+    sitemap.ts, robots.ts, opengraph-image.tsx
+  components/
+    entrance.tsx        # interactive brand-board entrance
+    nav.tsx, footer.tsx
+    sections/           # hero, universe, build, cases, about, community, contact, signature
+    ui.tsx, icons.tsx, reveal.tsx
+  lib/
+    content.ts          # single source of truth for all copy, links, and case studies
+public/
+  brand/                # brand board, emblems, headshot
+  resume.pdf
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Editing content
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Site copy, navigation, links, skills, stats, and full case-study bodies are all defined in **`src/lib/content.ts`** — edit there and the sections update automatically. No component changes needed for routine copy edits.
 
-## Deploy on Vercel
+## Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Deployed on **Vercel** — connect this repository and every push to `main` ships to production. Set the production domain to `pcdigitalsolutions.me` in the Vercel project settings.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Contact
+
+**Aldo Chernes-Pineda** — Cybersecurity & IAM AI Engineer
+
+- Email: [aacp@pcdigitalsolutions.tech](mailto:aacp@pcdigitalsolutions.tech)
+- LinkedIn: [linkedin.com/in/aldochernes-pineda](https://www.linkedin.com/in/aldochernes-pineda)
+- GitHub: [PC-DigitalSolutions](https://github.com/PC-DigitalSolutions)
+
+---
+
+© PC Digital Solutions. Code and content are the author's own work; case-study engagement details are anonymized and generalized.
