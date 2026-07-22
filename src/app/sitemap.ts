@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { work } from "@/lib/content";
+import { work, research } from "@/lib/content";
 
 const base = "https://pcdigitalsolutions.me";
 
@@ -12,6 +12,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.8,
+    })),
+    ...research.map((r) => ({
+      url: `${base}/research/${r.slug}`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
     })),
   ];
 }

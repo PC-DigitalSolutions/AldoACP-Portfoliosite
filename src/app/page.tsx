@@ -6,6 +6,7 @@ import { Signature } from "@/components/sections/signature";
 import { Universe } from "@/components/sections/universe";
 import { Build } from "@/components/sections/build";
 import { Cases } from "@/components/sections/cases";
+import { Research } from "@/components/sections/research";
 import { About } from "@/components/sections/about";
 import { Community } from "@/components/sections/community";
 import { Contact } from "@/components/sections/contact";
@@ -21,6 +22,7 @@ export default function Home() {
         <Universe />
         <Build />
         <Cases />
+        <Research />
         <About />
         <Community />
         <Contact />

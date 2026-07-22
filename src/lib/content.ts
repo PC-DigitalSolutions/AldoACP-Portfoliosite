@@ -306,6 +306,85 @@ export const work: WorkProject[] = [
   },
 ];
 
+// ── Research & Intelligence — long-form field reports (at /research/[slug]) ──
+export type ThreatVector = {
+  id: string;
+  vector: string;
+  source: string;
+  gates: string;
+  primary: string;
+  severity: "Critical" | "High" | "Medium" | "—";
+  escalated: boolean;
+  mitre: string;
+};
+
+export type ResearchPaper = {
+  slug: string;
+  title: string;
+  eyebrow: string;
+  category: string;
+  date: string;
+  author: string;
+  classification: string;
+  liveUrl?: string;
+  pdfHref?: string;
+  dek: string;
+  stats: { metric: string; label: string }[];
+  findings: string[];
+  vectors: ThreatVector[];
+  references: { org: string; title: string; url?: string }[];
+  note: string;
+};
+
+export const research: ResearchPaper[] = [
+  {
+    slug: "wc2026-world-cup",
+    title: "The 2026 FIFA World Cup Cyber Threat Landscape",
+    eyebrow: "Research & Intelligence · Field Report",
+    category: "Threat Intelligence White Paper",
+    date: "July 2026",
+    author: "Aldo Chernes-Pineda · PC Digital Solutions",
+    classification: "TLP:CLEAR — Public",
+    liveUrl: "https://cybershield.pcdigitalsolutions.tech",
+    pdfHref: "/wc2026-world-cup-threat-report.html",
+    dek: "A landscape assessment of the largest fan-directed cybercrime surge yet measured — and reproducible, MITRE-mapped results from running its documented attack vectors through CyberShield AI's multi-agent engine. Presented as an architectural proof-of-concept, with every external figure attributed and every platform result reproducible.",
+    stats: [
+      { metric: "9/10", label: "Documented vectors routed correctly" },
+      { metric: "909", label: "Live headlines assessed in one cycle" },
+      { metric: "222", label: "Flagged as threats · $0 LLM cost" },
+      { metric: "MITRE", label: "ATT&CK-mapped threat reports" },
+    ],
+    findings: [
+      "9 of 10 documented World Cup attack vectors routed to the correct specialist domain — with zero false positives on the benign control signal.",
+      "Every multi-domain event (4 of them) was auto-escalated to human-in-the-loop review.",
+      "The Primary Arbiter promoted a Critical synthetic-media verdict above a co-occurring scam (Report CS-IV-9D05BD23) — the more dangerous interpretation won.",
+      "A single live-monitor session assessed 909 real headlines and flagged 222 as threats at keyword speed, independently corroborating the deepfake and state-nexus activity reported by Group-IB, Check Point, and CISA.",
+    ],
+    vectors: [
+      { id: "01", vector: "Cloned FIFA SSO credential-harvest portal", source: "Group-IB · GHOST STADIUM", gates: "A + B", primary: "Anti-Scammer Goalie", severity: "High", escalated: true, mitre: "T1566" },
+      { id: "02", vector: "Deepfaked FIFA official pushing a fake giveaway", source: "FortiGuard · IC3", gates: "A + C", primary: "Red Card Sentinel", severity: "Critical", escalated: true, mitre: "T1608.005" },
+      { id: "03", vector: "Android banking malware in a fake streaming app", source: "Group-IB · Rescana", gates: "A", primary: "Anti-Scammer Goalie", severity: "High", escalated: false, mitre: "T1566" },
+      { id: "04", vector: "Ticketing-platform DDoS + bot surge", source: "Unit 42 · CCCS", gates: "D", primary: "Las Barras Bravas", severity: "High", escalated: false, mitre: "T1498" },
+      { id: "05", vector: "Carder ring buying real tickets with stolen cards", source: "Recorded Future", gates: "A", primary: "Anti-Scammer Goalie", severity: "High", escalated: false, mitre: "T1566" },
+      { id: "06", vector: "Leaked fan passport / PII dark-web dump", source: "Group-IB", gates: "B", primary: "Sideline Referee", severity: "Medium", escalated: false, mitre: "T1020" },
+      { id: "07", vector: "FBI-listed typosquatted FIFA spoof domains", source: "IC3 PSA260527", gates: "A", primary: "Anti-Scammer Goalie", severity: "High", escalated: false, mitre: "T1566" },
+      { id: "08", vector: "Bot-flood-fronted SSO phishing kit", source: "Check Point · Group-IB", gates: "A + D", primary: "Anti-Scammer Goalie", severity: "High", escalated: true, mitre: "T1566" },
+      { id: "09", vector: "Fake FIFA recruitment PII harvest (jobs-fifa.com)", source: "Rescana · KnowBe4", gates: "A + B", primary: "Anti-Scammer Goalie", severity: "High", escalated: true, mitre: "T1566" },
+      { id: "10", vector: "Control — benign fan question", source: "Correctly cleared, no gate triggered", gates: "none", primary: "—", severity: "—", escalated: false, mitre: "cleared" },
+    ],
+    references: [
+      { org: "Group-IB", title: "The GHOST STADIUM Score: Billions At Stake At The World's Largest Football Tournament", url: "https://www.group-ib.com/blog/ghost-stadium-football-fraud/" },
+      { org: "FBI IC3", title: "Threat Actors Spoofing FIFA Websites in Advance of the 2026 World Cup (PSA260527)", url: "https://www.ic3.gov/PSA/2026/PSA260527" },
+      { org: "Check Point", title: "A single typo could derail your World Cup plans (via Help Net Security)", url: "https://www.helpnetsecurity.com/2026/05/28/2026-fifa-world-cup-scams/" },
+      { org: "Recorded Future", title: "Chinese-speaking fraud gang could be stealing millions from 2026 World Cup fans", url: "https://therecord.media/chinese-speaking-fraud-gang-fifa-world-cup-scam" },
+      { org: "Palo Alto Unit 42", title: "2026 World Cup: Discussing The World's Biggest Game's Attack Surface", url: "https://unit42.paloaltonetworks.com/fifa-world-cup-attack-surface/" },
+      { org: "FortiGuard Labs", title: "Cybercriminals Are Targeting the FIFA World Cup 2026", url: "https://www.fortinet.com/blog/threat-research/cybercriminals-are-targeting-the-fifa-world-cup-2026" },
+      { org: "CISA", title: "Joint advisory AA26-097A — Iranian-affiliated ICS/PLC targeting & 2026 World Cup preparedness" },
+    ],
+    note: "CyberShield AI is presented here as an architectural proof-of-concept and analytical framework, not as an enterprise sensor deployed on FIFA infrastructure. Third-party figures are attributed to their publishing organizations; CyberShield results are reproducible from retained JSON artifacts. Developed in partnership with the Raíces Cyber Organization (501(c)(3)) and Latinxs for Cybersecurity.",
+  },
+];
+
 export type Involvement = {
   org: string;
   role: string;
@@ -354,6 +433,7 @@ export const nav: { label: string; href: string }[] = [
   { label: "Work", href: "/#universe" },
   { label: "What I Build", href: "/#build" },
   { label: "Case Studies", href: "/#cases" },
+  { label: "Research", href: "/#research" },
   { label: "About", href: "/#about" },
   { label: "Community", href: "/#community" },
   { label: "Contact", href: "/#contact" },
