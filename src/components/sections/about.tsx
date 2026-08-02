@@ -28,7 +28,7 @@ export function About() {
               />
               <div>
                 <p className="text-lg font-semibold tracking-tight">Aldo Chernes-Pineda</p>
-                <p className="mt-0.5 text-sm text-muted">Cybersecurity Engineer · New Jersey</p>
+                <p className="mt-0.5 text-sm text-muted">Cybersecurity &amp; IAM · Financial Services · New Jersey</p>
               </div>
             </div>
             <p className="eyebrow text-cyan/80">The Legend Begins</p>
@@ -55,6 +55,17 @@ export function About() {
               creating tools that make people safer online. Founder of{" "}
               <span className="text-foreground">PC Digital Solutions</span> and creator of the{" "}
               <span className="text-gradient">CyberShield Universe</span>.
+            </p>
+            <p className="mt-5 leading-relaxed text-muted">
+              The founder chapter is built on a longer one. For{" "}
+              <span className="text-foreground">16+ years in financial services</span>, I worked in
+              identity and access management, technology risk, and security operations at
+              institutions including{" "}
+              <span className="text-foreground">Santander, Valley, and M&amp;T Bank</span> — the world
+              where least-privilege access, governance, and audit-ready controls aren&apos;t
+              buzzwords but daily discipline. I hold an{" "}
+              <span className="text-foreground">M.S. in Information Technology, Cybersecurity</span>{" "}
+              from SNHU. That background is exactly why CyberShield is engineered the way it is.
             </p>
             <p className="mt-5 leading-relaxed text-muted">
               My flagship, CyberShield AI, is where three things I care about intersect: security

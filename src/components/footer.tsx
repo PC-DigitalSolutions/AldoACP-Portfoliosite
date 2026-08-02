@@ -52,11 +52,6 @@ export function Footer() {
               </a>
             </li>
             <li>
-              <a href={`mailto:${profile.emailAlt}`} className="inline-flex items-center gap-2 text-muted transition-colors hover:text-cyan">
-                <Icon.mail className="h-4 w-4" /> Email (alt)
-              </a>
-            </li>
-            <li>
               <a href={profile.phoneHref} className="inline-flex items-center gap-2 text-muted transition-colors hover:text-cyan">
                 <Icon.phone className="h-4 w-4" /> {profile.phone}
               </a>

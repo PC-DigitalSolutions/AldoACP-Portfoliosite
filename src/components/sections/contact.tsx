@@ -62,10 +62,6 @@ export function Contact() {
             Prefer email? Reach me at{" "}
             <a href={`mailto:${profile.email}`} className="text-cyan/90 underline-offset-4 hover:underline">
               {profile.email}
-            </a>{" "}
-            or{" "}
-            <a href={`mailto:${profile.emailAlt}`} className="text-cyan/90 underline-offset-4 hover:underline">
-              {profile.emailAlt}
             </a>
             .
           </p>

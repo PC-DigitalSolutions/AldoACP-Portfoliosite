@@ -3,17 +3,20 @@
 
 export const profile = {
   name: "Aldo Chernes-Pineda",
-  role: "Cybersecurity Engineer • AI Builder • Founder of PC Digital Solutions",
+  role: "Cybersecurity & IAM Professional • AI Builder • Founder of PC Digital Solutions",
   signature:
     "I create digital guardians that protect people, empower businesses, and push cybersecurity forward.",
   location: "Cliffside Park, NJ · USA",
   email: "aacp@pcdigitalsolutions.tech",
-  emailAlt: "aldochpin92@gmail.com",
   phone: "(551) 379-6524",
   phoneHref: "tel:+15513796524",
   linkedin: "https://www.linkedin.com/in/aldochernes-pineda",
   github: "https://github.com/PC-DigitalSolutions",
   resumeHref: "/resume.pdf",
+  // Financial-services credibility bridge — reconciles the founder brand with
+  // 16 years of fin-serv IAM/risk experience for employment screeners.
+  credibility:
+    "16+ years in financial services — IAM, technology risk, and security operations at Santander, Valley, and M&T Bank · M.S. Information Technology, Cybersecurity (SNHU).",
 };
 
 // CyberShield AI — the flagship, and its first mission.
@@ -199,7 +202,7 @@ export const work: WorkProject[] = [
       "A network analysis and redesign for a multi-site enterprise planning aggressive growth — replacing single points of failure with a highly available, segmented, SD-WAN backbone engineered for real-time traffic.",
     context:
       "A multi-site energy company was preparing for a 50% increase in headcount and two new regional offices within two years. Its existing network carried a single point of failure at the primary office and across the inter-office WAN link, ran one site with no direct firewall protection, and had bandwidth bottlenecks that degraded VoIP, video conferencing, and SQL database access.",
-    role: "Network consultant (engagement deliverable)",
+    role: "Graduate project · M.S. Cybersecurity, SNHU",
     timeframe: "2025",
     stack: ["OSI model analysis", "SD-WAN", "High-availability firewalls", "Network segmentation", "QoS", "SIEM", "VoIP / Video / SQL"],
     challenge: [
@@ -226,7 +229,7 @@ export const work: WorkProject[] = [
       "SIEM-based continuous threat detection.",
       "Growth-ready, segmented architecture for two new regional offices.",
     ],
-    note: "Anonymized engagement deliverable. Organization details generalized; architecture and analysis are my own work.",
+    note: "Graduate project from my M.S. in Cybersecurity at SNHU. The organization is a case scenario; the architecture, analysis, and design decisions are entirely my own work.",
   },
   {
     slug: "healthcare-data-platform",
@@ -237,7 +240,7 @@ export const work: WorkProject[] = [
       "A complete DBMS solution for a research hospital — unifying fragmented clinical and research data into a single, HIPAA-aligned platform with role-based access, PHI encryption, and full auditability.",
     context:
       "A mid-size research hospital running both clinical operations and controlled drug studies was held back by fragmented, siloed legacy systems: no encryption at rest, password-only authentication, no centralized audit logging, and no way to support clinical-trial data requirements. The gaps threatened patient safety, research integrity, and regulatory compliance.",
-    role: "Database & security architect (engagement deliverable)",
+    role: "Graduate project · M.S. Cybersecurity, SNHU",
     timeframe: "2026",
     stack: ["Conceptual / logical / physical DB design", "RBAC", "AES-256 encryption", "HIPAA controls", "Audit logging", "Enterprise data modeling", "SQL"],
     challenge: [
@@ -264,7 +267,7 @@ export const work: WorkProject[] = [
       "Clinical-trial workflow support and lab/insurer interoperability.",
       "Law, ethics, and database-security management plan.",
     ],
-    note: "Anonymized engagement deliverable. Organization details generalized; design and analysis are my own work.",
+    note: "Graduate project from my M.S. in Cybersecurity at SNHU. The organization is a case scenario; the data model, controls, and analysis are entirely my own work.",
   },
   {
     slug: "security-awareness-program",
@@ -275,7 +278,7 @@ export const work: WorkProject[] = [
       "A comprehensive security-awareness and human-risk program for a mid-size enterprise with a weak security posture — ten interlocking policies, a stakeholder communication plan, and a culture shift from fear to transparency.",
     context:
       "A mid-size enterprise was operating with a critically low security posture: successful phishing attacks, recurring insider theft, no log collection, and vulnerability assessments run only once every three years. High turnover and low morale were fueling both unintentional errors and intentional insider threats. Acting in a CISO capacity, I designed a program to raise the posture from the human layer up.",
-    role: "Security program lead / CISO capacity (engagement deliverable)",
+    role: "Graduate project · M.S. Cybersecurity, SNHU",
     timeframe: "2026",
     stack: ["NIST SP 800-53", "Security awareness training", "Phishing simulation", "Separation of duties", "IDPS / SIEM", "Vulnerability management", "Insider-threat controls"],
     challenge: [
@@ -302,7 +305,7 @@ export const work: WorkProject[] = [
       "Centralized SIEM log management and daily monitoring.",
       "Stakeholder-specific communication and culture-change plan.",
     ],
-    note: "Anonymized engagement deliverable. Organization details generalized; program design is my own work.",
+    note: "Graduate project from my M.S. in Cybersecurity at SNHU, designed in a simulated CISO capacity. The organization is a case scenario; the program design and policy set are entirely my own work.",
   },
 ];
 

@@ -17,16 +17,20 @@ const siteUrl = "https://pcdigitalsolutions.me";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Aldo Chernes-Pineda — Cybersecurity Engineer · AI Builder · Founder",
+    default:
+      "Aldo Chernes-Pineda — Cybersecurity & IAM Professional · AI Builder · Founder",
     template: "%s · PC Digital Solutions",
   },
   description:
-    "I build intelligent cybersecurity agents that protect, detect, and defend. Founder of PC Digital Solutions and creator of the CyberShield Universe.",
+    "Cybersecurity and IAM professional with 16+ years in financial services risk. I build intelligent cybersecurity agents that protect, detect, and defend. Founder of PC Digital Solutions and creator of the CyberShield Universe.",
   keywords: [
     "Aldo Chernes-Pineda",
-    "Cybersecurity Engineer",
+    "Cybersecurity Analyst",
+    "IAM Engineer",
+    "Identity and Access Management",
+    "Technology Risk",
+    "Financial Services Security",
     "AI Agents",
-    "IAM",
     "PC Digital Solutions",
     "CyberShield",
     "El Guardián",
@@ -38,16 +42,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Aldo Chernes-Pineda — Cybersecurity Engineer · AI Builder · Founder",
+    title: "Aldo Chernes-Pineda — Cybersecurity & IAM Professional · AI Builder · Founder",
     description:
-      "I build intelligent cybersecurity agents that protect, detect, and defend. Creator of the CyberShield Universe.",
+      "16+ years in financial services IAM and technology risk. I build intelligent cybersecurity agents that protect, detect, and defend. Creator of the CyberShield Universe.",
     siteName: "PC Digital Solutions",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aldo Chernes-Pineda — Cybersecurity Engineer · AI Builder · Founder",
+    title: "Aldo Chernes-Pineda — Cybersecurity & IAM Professional · AI Builder · Founder",
     description:
-      "I build intelligent cybersecurity agents that protect, detect, and defend.",
+      "16+ years in financial services IAM and technology risk. I build intelligent cybersecurity agents that protect, detect, and defend.",
   },
 };
 

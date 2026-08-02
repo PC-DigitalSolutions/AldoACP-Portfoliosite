@@ -46,13 +46,22 @@ export function Hero() {
             className="mt-4"
           >
             <p className="font-mono text-sm uppercase tracking-[0.16em] text-cyan/90 sm:text-base">
-              Cybersecurity Engineer <span className="text-muted">•</span> AI Builder{" "}
+              Cybersecurity &amp; IAM <span className="text-muted">•</span> AI Builder{" "}
               <span className="text-muted">•</span> Founder of PC Digital Solutions
             </p>
             <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.22em] text-muted sm:text-xs">
               Multi-Agent Security <span className="text-gold/70">·</span> Network{" "}
               <span className="text-gold/70">·</span> Data Architecture
             </p>
+          </motion.div>
+
+          <motion.div
+            variants={rise}
+            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+            className="mt-5 max-w-xl rounded-xl border border-gold/25 bg-gold/[0.04] px-4 py-3"
+          >
+            <p className="eyebrow mb-1 text-gold/80">Forged in Financial Services</p>
+            <p className="text-sm leading-relaxed text-muted">{profile.credibility}</p>
           </motion.div>
 
           <motion.p
