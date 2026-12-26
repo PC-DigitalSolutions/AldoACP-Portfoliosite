@@ -34,7 +34,7 @@ export function GuardianVisual() {
       {/* mission badge */}
       <div className="absolute -bottom-3 left-1/2 z-20 -translate-x-1/2 whitespace-nowrap rounded-full border border-gold/40 bg-background/90 px-4 py-1.5 shadow-[0_10px_30px_-12px_rgba(246,189,74,0.6)] backdrop-blur">
         <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-gold">
-          Defending · FIFA World Cup 2026
+          First Mission · FIFA World Cup 2026
         </span>
       </div>
 

@@ -79,7 +79,7 @@ Deployed on **Vercel** — connect this repository and every push to `main` ship
 
 **Aldo Chernes-Pineda** — Cybersecurity & IAM AI Engineer
 
-- Email: [aacp@pcdigitalsolutions.tech](mailto:aacp@pcdigitalsolutions.tech)
+- Email: [aldochpin92@gmail.com](mailto:aldochpin92@gmail.com)
 - LinkedIn: [linkedin.com/in/aldochernes-pineda](https://www.linkedin.com/in/aldochernes-pineda)
 - GitHub: [PC-DigitalSolutions](https://github.com/PC-DigitalSolutions)
 

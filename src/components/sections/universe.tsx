@@ -13,7 +13,7 @@ export function Universe() {
             The <span className="text-gradient">CyberShield Universe</span>
           </>
         }
-        intro="CyberShield AI is a multi-agent defense platform. El Guardián is the routing brain; a squad of specialist agents does the work. Its first mission: protecting fans at the 2026 FIFA World Cup."
+        intro="CyberShield AI is a multi-agent defense platform. El Guardián is the routing brain; a squad of specialist agents does the work. Its first mission was protecting fans at the 2026 FIFA World Cup."
       />
 
       {/* Flagship / first mission — El Guardián */}

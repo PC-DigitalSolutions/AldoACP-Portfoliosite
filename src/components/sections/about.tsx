@@ -28,7 +28,7 @@ export function About() {
               />
               <div>
                 <p className="text-lg font-semibold tracking-tight">Aldo Chernes-Pineda</p>
-                <p className="mt-0.5 text-sm text-muted">Cybersecurity &amp; IAM · Financial Services · New Jersey</p>
+                <p className="mt-0.5 text-sm text-muted">Cybersecurity &amp; IAM · Financial Services · Florida</p>
               </div>
             </div>
             <p className="eyebrow text-cyan/80">The Legend Begins</p>

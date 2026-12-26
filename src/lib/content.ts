@@ -6,10 +6,10 @@ export const profile = {
   role: "Cybersecurity & IAM Professional • AI Builder • Founder of PC Digital Solutions",
   signature:
     "I create digital guardians that protect people, empower businesses, and push cybersecurity forward.",
-  location: "Cliffside Park, NJ · USA",
-  email: "aacp@pcdigitalsolutions.tech",
-  phone: "(551) 379-6524",
-  phoneHref: "tel:+15513796524",
+  location: "Deltona, FL · USA",
+  email: "aldochpin92@gmail.com",
+  phone: "(386) 880-5787",
+  phoneHref: "tel:+13868805787",
   linkedin: "https://www.linkedin.com/in/aldochernes-pineda",
   github: "https://github.com/PC-DigitalSolutions",
   resumeHref: "/resume.pdf",
@@ -26,7 +26,7 @@ export const mission = {
   identity: "The command center of CyberShield AI.",
   logo: "/brand/cybershield-ai-logo.jpg",
   description:
-    "A community-trained cyber-defense brain for the 2026 FIFA World Cup. El Guardián classifies every incoming signal — a suspicious text, a sketchy link, a traffic spike — routes it to the right specialist agent, resolves conflicts between them, and returns a single Unified Threat Report mapped to MITRE ATT&CK.",
+    "A community-trained cyber-defense brain, first built for the 2026 FIFA World Cup. El Guardián classifies every incoming signal — a suspicious text, a sketchy link, a traffic spike — routes it to the right specialist agent, resolves conflicts between them, and returns a single Unified Threat Report mapped to MITRE ATT&CK.",
   tags: ["Multi-agent CNS", "Human-in-the-loop", "MITRE ATT&CK", "FastAPI · Next.js 16"],
   liveUrl: "https://cybershield.pcdigitalsolutions.tech",
   caseStudyUrl: "/work/el-guardian",
