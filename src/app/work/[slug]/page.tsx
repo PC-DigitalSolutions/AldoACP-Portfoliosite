@@ -93,6 +93,18 @@ export default async function WorkPage({
                   <Icon.external className="h-4 w-4" />
                 </a>
               )}
+              {project.links?.map((l) => (
+                <a
+                  key={l.href}
+                  href={l.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full bg-cyan px-5 py-3 text-sm font-semibold tracking-tight text-[#04121a] transition-all duration-200 hover:brightness-110"
+                >
+                  {l.label}
+                  <Icon.external className="h-4 w-4" />
+                </a>
+              ))}
               <a
                 href="/#contact"
                 className="inline-flex items-center gap-2 rounded-full border border-border bg-white/[0.03] px-5 py-3 text-sm font-semibold tracking-tight text-foreground transition-all duration-200 hover:border-cyan/60 hover:bg-white/[0.06]"

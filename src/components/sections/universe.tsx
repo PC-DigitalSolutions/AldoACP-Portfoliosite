@@ -1,7 +1,7 @@
 import { Reveal, RevealGroup } from "../reveal";
 import { Section, SectionHeading } from "../ui";
 import { Icon } from "../icons";
-import { mission, agents } from "@/lib/content";
+import { mission, agents, sentinel } from "@/lib/content";
 
 export function Universe() {
   return (
@@ -121,6 +121,68 @@ export function Universe() {
           );
         })}
       </RevealGroup>
+
+      {/* Next build — Sentinel IAM */}
+      <Reveal>
+        <article className="group relative mt-12 overflow-hidden rounded-2xl border border-gold/25 bg-surface/60 p-6 sm:p-8">
+          <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-gold/10 blur-3xl" />
+          <div className="relative grid gap-6 md:grid-cols-[auto_1fr] md:items-start">
+            <span className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-2xl border border-border bg-background">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={sentinel.logo}
+                alt="Sentinel IAM"
+                width={64}
+                height={64}
+                loading="lazy"
+                className="h-full w-full object-cover"
+              />
+            </span>
+
+            <div>
+              <div className="flex flex-wrap items-center gap-3">
+                <p className="font-mono text-[11px] uppercase tracking-wider text-gold/90">
+                  {sentinel.eyebrow}
+                </p>
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-gold/30 bg-gold/10 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-gold">
+                  <span className="h-1.5 w-1.5 rounded-full bg-gold" /> Lab project
+                </span>
+              </div>
+              <h3 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">{sentinel.name}</h3>
+              <p className="mt-1 text-sm font-medium text-gold">{sentinel.identity}</p>
+              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">{sentinel.description}</p>
+
+              <div className="mt-4 flex flex-wrap gap-1.5">
+                {sentinel.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="rounded-md border border-border bg-white/[0.02] px-2 py-1 font-mono text-[10px] uppercase tracking-wide text-muted"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+
+              <div className="mt-6 flex flex-wrap gap-2">
+                <a
+                  href={sentinel.demoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-cyan px-4 py-2 text-sm font-semibold text-[#04121a] transition-all hover:brightness-110"
+                >
+                  Watch the Demo <Icon.external className="h-3.5 w-3.5" />
+                </a>
+                <a
+                  href={sentinel.caseStudyUrl}
+                  className="inline-flex items-center gap-1.5 rounded-full bg-white/[0.05] px-4 py-2 text-sm font-semibold transition-colors hover:bg-white/10"
+                >
+                  View Case Study <Icon.arrow className="h-3.5 w-3.5" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </Reveal>
 
       <p className="mt-8 text-center text-sm text-muted">
         The roster grows — new specialist agents ship as the CyberShield Universe expands.

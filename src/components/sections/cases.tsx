@@ -14,7 +14,7 @@ export function Cases() {
             Featured <span className="text-gradient">Case Studies</span>
           </>
         }
-        intro="One live production platform alongside graduate work from my M.S. in Cybersecurity — spanning multi-agent security engineering, resilient network architecture, HIPAA-grade data platforms, and human-risk programs. Each takes a problem from analysis to a delivered, defensible solution."
+        intro="One live production platform and an IBM lab AI agent, alongside graduate work from my M.S. in Cybersecurity — spanning multi-agent security engineering, resilient network architecture, HIPAA-grade data platforms, and human-risk programs. Each takes a problem from analysis to a delivered, defensible solution."
       />
 
       <RevealGroup className="mt-12 grid gap-4 md:grid-cols-2">

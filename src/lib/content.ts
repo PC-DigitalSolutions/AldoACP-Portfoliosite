@@ -32,6 +32,19 @@ export const mission = {
   caseStudyUrl: "/work/el-guardian",
 };
 
+// Sentinel IAM — the next build after El Guardián.
+export const sentinel = {
+  name: "Sentinel IAM",
+  eyebrow: "The Next Guardian · IBM SkillsBuild AI Lab",
+  identity: "One agent. One job: suspicious bank logins.",
+  logo: "/brand/sentinel-iam-logo.jpg",
+  description:
+    "An AI agent on IBM watsonx Orchestrate that investigates a suspicious bank login, explains the risk in plain language, and ranks the best responses with a reason for each. It never acts by itself: a human analyst approves every step.",
+  tags: ["watsonx Orchestrate", "Agentic tool calling", "Human approval", "Prompt-injection tested"],
+  demoUrl: "https://youtu.be/qkgOH36p7Dc",
+  caseStudyUrl: "/work/sentinel-iam",
+};
+
 export type Agent = {
   name: string;
   gate: string;
@@ -110,6 +123,14 @@ export const caseStudies: CaseStudy[] = [
     status: "live",
   },
   {
+    title: "Sentinel IAM",
+    tag: "AI agent · Identity security",
+    blurb:
+      "An AI agent on IBM watsonx Orchestrate that triages suspicious bank logins, explains the risk, and ranks responses for a human analyst to approve. Tested against 9 live scenarios, including a prompt-injection attack.",
+    href: "/work/sentinel-iam",
+    status: "case study",
+  },
+  {
     title: "Resilient Enterprise Network",
     tag: "Network architecture & resilience",
     blurb:
@@ -142,6 +163,7 @@ export type WorkProject = {
   category: string;
   status: "live" | "case study";
   liveUrl?: string;
+  links?: { label: string; href: string }[];
   summary: string;
   context: string;
   role: string;
@@ -192,6 +214,48 @@ export const work: WorkProject[] = [
       "Responsive command-center dashboard with severity badges and one-click mitigations.",
       "CORS-hardened API validated under simulated traffic surges.",
     ],
+  },
+  {
+    slug: "sentinel-iam",
+    title: "Sentinel IAM",
+    category: "AI Agent · Identity Security",
+    status: "case study",
+    links: [
+      { label: "Watch the demo", href: "https://youtu.be/qkgOH36p7Dc" },
+      { label: "View on GitHub", href: "https://github.com/PC-DigitalSolutions/IBM-Sentinel-IAM" },
+    ],
+    summary:
+      "An AI agent that helps a bank's security analyst triage a suspicious login. Sentinel gathers the evidence, explains the risk, and ranks the possible responses. A human approves every action.",
+    context:
+      "When a bank flags a suspicious login, an analyst checks the user's normal location, device, and hours, looks up the IP, and decides what to do, all by hand. Industry surveys put that work at 55 to 75 minutes per alert. Move too slowly and an attacker keeps the account. Overreact and a real customer is locked out.",
+    role: "Project lead & architect · Team Bastion",
+    timeframe: "September–November 2026",
+    stack: ["IBM watsonx Orchestrate", "IBM Bob", "Python", "FastAPI", "OpenAPI", "pytest"],
+    challenge: [
+      "Investigating a single suspicious login by hand is slow and repetitive.",
+      "Overreacting to a harmless login locks out a real customer.",
+      "An AI agent that can change credentials on its own is a risk in itself.",
+      "Attackers can hide instructions inside alert data to manipulate the agent.",
+    ],
+    approach: [
+      { title: "Kept it to one agent", detail: "One agent, three tools, and one response playbook. Sentinel chooses which tools to call based on the alert in front of it." },
+      { title: "Made the risk score rule-based", detail: "Impossible travel, threat-listed IPs, unrecognized devices, and off-hours activity are scored by fixed rules, so the same login always gets the same score." },
+      { title: "Put a human in charge", detail: "Sentinel ranks its recommendations and waits. Approvals and rejections are recorded, and the agent never executes a credential change." },
+      { title: "Attacked it, then fixed it", detail: "Live testing included an alert carrying hidden instructions to rate it low risk. Sentinel named the attempt and still rated the login Critical. Weaknesses found along the way were fixed and re-tested." },
+    ],
+    outcomes: [
+      { metric: "9", label: "Live test scenarios passed" },
+      { metric: "38", label: "Automated tests passing" },
+      { metric: "4.25/5", label: "Rating from IBM judges" },
+      { metric: "0", label: "Actions taken without approval" },
+    ],
+    highlights: [
+      "Plain-language verdicts from Low to Critical, with the evidence behind each one.",
+      "Ranked responses, from no action to step-up MFA to session revocation.",
+      "An audit line for every analyst decision.",
+      "Gives no verdict when the evidence is missing.",
+    ],
+    note: "Built for the IBM SkillsBuild AI Experiential Learning Lab, Fall 2026. This is a lab project tested on fictional data, not a system deployed at a bank. The 55 to 75 minute figure comes from industry surveys. The OpenAPI specification was contributed by a Team Bastion teammate, credited in the GitHub repository.",
   },
   {
     slug: "resilient-network-architecture",
