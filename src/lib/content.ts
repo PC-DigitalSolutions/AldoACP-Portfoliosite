@@ -188,7 +188,7 @@ export const work: WorkProject[] = [
     context:
       "High-volume global events like the 2026 FIFA World Cup open an enormous attack surface: rapid-fire ticket fraud, phishing domains, romance scams, deepfake broadcasts, and crowd-scale traffic surges — most of it too brief and too localized for static detection tools to catch in time. I set out to build a defense brain that a non-technical public could feed, and a SOC analyst could trust.",
     role: "Founder · Full-stack architect & engineer",
-    timeframe: "2025–2026 · Ongoing",
+    timeframe: "January 2026 – Present",
     stack: ["Python", "FastAPI", "Multi-agent orchestration", "Next.js 16", "React", "Tailwind CSS", "MITRE ATT&CK", "Vercel · Render"],
     challenge: [
       "Static threat detection misses short, context-specific fraud campaigns before financial and data loss occurs.",
